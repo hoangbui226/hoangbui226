@@ -1,5 +1,3 @@
-<img src="assets/cover.png" alt="Robotics projects: ball balancer and Rubik's cube solver" width="100%">
-
 Just a student loves doing Robotics stuff
 ---
 ![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
